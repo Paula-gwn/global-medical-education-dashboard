@@ -1,0 +1,58 @@
+-- DAX Starter Measures (rename table/column refs to match your model)
+-- Save as dax_starter.txt and copy into Power BI as needed.
+
+Total Learners = DISTINCTCOUNT(learners[learner_id])
+
+Total Enrollments = COUNTROWS(enrollments)
+
+Attended Count = CALCULATE(COUNTROWS(enrollments), enrollments[attended] = 1)
+
+Completed Count = CALCULATE(COUNTROWS(enrollments), enrollments[completed] = 1)
+
+Completion Rate % = DIVIDE([Completed Count], [Attended Count])
+
+Average Time Spent (min) = AVERAGE(enrollments[time_spent_minutes])
+
+Average Satisfaction (1-5) = AVERAGE(surveys[satisfaction_score_1to5])
+
+NPS (approx) = AVERAGEX(VALUES(enrollments[program_id]), AVERAGE(surveys[nps_score_-100to100]))
+
+Pre Score = AVERAGE(assessments[pre_score])
+Post Score = AVERAGE(assessments[post_score])
+Knowledge Improvement = [Post Score] - [Pre Score]
+
+-- Create a Calendar table for time intelligence
+Calendar = 
+ADDCOLUMNS(
+    CALENDAR(DATE(2023,1,1), DATE(2025,12,31)),
+    "Year", YEAR([Date]),
+    "Quarter", "Q" & FORMAT([Date], "Q"),
+    "Month", FORMAT([Date], "YYYY-MM")
+)
+
+YTD Learners = TOTALYTD([Total Learners], 'Calendar'[Date])
+
+Rolling 12M Completions = 
+VAR LastDate = MAX('Calendar'[Date])
+RETURN
+CALCULATE([Completed Count], DATESINPERIOD('Calendar'[Date], LastDate, -12, MONTH))
+
+DQ Issues (30D) = 
+CALCULATE(SUM(data_quality_issues[count]), DATESINPERIOD('Calendar'[Date], MAX('Calendar'[Date]), -30, DAY))
+
+Automation Success Rate % = 
+VAR SuccessRuns = CALCULATE(COUNTROWS(automation_workflows), automation_workflows[status] = "Success")
+VAR AllRuns = COUNTROWS(automation_workflows)
+RETURN DIVIDE(SuccessRuns, AllRuns)
+
+Courses Meeting KPI % = 
+VAR KPICompleted = 0.75
+VAR KPISatisfaction = 4.2
+VAR _tbl =
+    ADDCOLUMNS(
+        VALUES(enrollments[program_id]),
+        "comp_rate", CALCULATE(DIVIDE([Completed Count], [Attended Count])),
+        "avg_sat", CALCULATE([Average Satisfaction (1-5)])
+    )
+RETURN
+AVERAGEX(_tbl, IF([comp_rate] >= KPICompleted && [avg_sat] >= KPISatisfaction, 1, 0))

@@ -1,0 +1,61 @@
+program_id,title,program_type,specialty,region,launch_date,status,owner
+P001,Foundations of Infectious Disease,Workshop,Neurology,North America,2023-12-13,Active,MedEd Team A
+P002,Updates in Oncology,Virtual Symposium,Ophthalmology,North America,2023-02-19,Planned,MedEd Team A
+P003,Advanced Neurology,Virtual Symposium,Cardiology,North America,2023-02-11,Completed,MedEd Team C
+P004,Updates in Ophthalmology,Self-paced eLearning,Ophthalmology,Europe,2025-07-04,Completed,MedEd Team B
+P005,Advanced Infectious Disease,Certification Course,Immunology,North America,2024-03-07,Active,MedEd Team A
+P006,Masterclass in Oncology,Webinar,Ophthalmology,Europe,2023-05-31,Active,MedEd Team B
+P007,Updates in Immunology,Webinar,Infectious Disease,Asia Pacific,2024-12-14,Active,MedEd Team C
+P008,Essentials of Oncology,Virtual Symposium,Immunology,North America,2025-08-18,Archived,MedEd Team B
+P009,Advanced Infectious Disease,Webinar,Oncology,Middle East & Africa,2023-12-21,Completed,MedEd Team B
+P010,Advanced Oncology,Certification Course,Immunology,North America,2024-12-05,Completed,MedEd Team C
+P011,Advanced Immunology,Workshop,Neurology,Asia Pacific,2024-02-19,Active,MedEd Team C
+P012,Updates in Infectious Disease,Self-paced eLearning,Cardiology,North America,2024-01-16,Planned,MedEd Team A
+P013,Essentials of Immunology,Virtual Symposium,Neurology,Latin America,2024-05-18,Archived,MedEd Team A
+P014,Foundations of Immunology,Certification Course,Immunology,Europe,2023-04-13,Active,MedEd Team A
+P015,Masterclass in Neurology,Certification Course,Ophthalmology,Middle East & Africa,2024-12-13,Active,MedEd Team A
+P016,Advanced Neurology,Virtual Symposium,Cardiology,Asia Pacific,2024-02-13,Active,MedEd Team C
+P017,Essentials of Cardiology,Certification Course,Immunology,Middle East & Africa,2023-12-07,Active,MedEd Team A
+P018,Essentials of Oncology,Webinar,Oncology,Middle East & Africa,2023-08-26,Completed,MedEd Team C
+P019,Essentials of Cardiology,Webinar,Ophthalmology,Europe,2024-08-15,Active,MedEd Team C
+P020,Updates in Immunology,Virtual Symposium,Oncology,Latin America,2023-06-27,Active,MedEd Team C
+P021,Masterclass in Infectious Disease,Workshop,Oncology,Middle East & Africa,2024-03-31,Completed,MedEd Team B
+P022,Essentials of Oncology,Workshop,Cardiology,Europe,2023-10-05,Active,MedEd Team C
+P023,Masterclass in Infectious Disease,Virtual Symposium,Cardiology,North America,2023-11-05,Active,MedEd Team A
+P024,Advanced Cardiology,Virtual Symposium,Oncology,Asia Pacific,2025-07-19,Active,MedEd Team B
+P025,Foundations of Oncology,Workshop,Immunology,Latin America,2024-01-07,Completed,MedEd Team A
+P026,Updates in Oncology,Webinar,Infectious Disease,Europe,2025-01-24,Completed,MedEd Team A
+P027,Advanced Neurology,Certification Course,Cardiology,Middle East & Africa,2023-09-14,Active,MedEd Team B
+P028,Updates in Ophthalmology,Self-paced eLearning,Cardiology,Middle East & Africa,2023-11-09,Completed,MedEd Team C
+P029,Essentials of Infectious Disease,Workshop,Ophthalmology,Asia Pacific,2025-03-15,Completed,MedEd Team B
+P030,Advanced Neurology,Webinar,Immunology,North America,2023-02-02,Active,MedEd Team C
+P031,Advanced Cardiology,Self-paced eLearning,Oncology,Middle East & Africa,2023-04-21,Completed,MedEd Team C
+P032,Advanced Oncology,Webinar,Immunology,North America,2023-04-21,Active,MedEd Team C
+P033,Masterclass in Infectious Disease,Certification Course,Neurology,Europe,2025-04-17,Active,MedEd Team A
+P034,Updates in Ophthalmology,Self-paced eLearning,Ophthalmology,Middle East & Africa,2024-09-24,Planned,MedEd Team A
+P035,Foundations of Infectious Disease,Certification Course,Immunology,North America,2024-10-20,Planned,MedEd Team B
+P036,Foundations of Infectious Disease,Webinar,Oncology,Latin America,2024-09-17,Archived,MedEd Team C
+P037,Foundations of Neurology,Self-paced eLearning,Neurology,Asia Pacific,2025-04-13,Active,MedEd Team B
+P038,Essentials of Neurology,Workshop,Ophthalmology,Europe,2024-01-24,Active,MedEd Team A
+P039,Updates in Oncology,Webinar,Infectious Disease,Latin America,2025-04-19,Completed,MedEd Team A
+P040,Advanced Neurology,Certification Course,Ophthalmology,North America,2025-01-17,Active,MedEd Team A
+P041,Foundations of Neurology,Certification Course,Oncology,Latin America,2024-08-29,Active,MedEd Team B
+P042,Masterclass in Ophthalmology,Virtual Symposium,Infectious Disease,Latin America,2025-01-26,Completed,MedEd Team A
+P043,Masterclass in Neurology,Webinar,Cardiology,Europe,2025-04-22,Active,MedEd Team A
+P044,Foundations of Oncology,Virtual Symposium,Ophthalmology,Asia Pacific,2025-02-20,Planned,MedEd Team C
+P045,Foundations of Cardiology,Webinar,Neurology,Europe,2023-04-17,Active,MedEd Team C
+P046,Advanced Ophthalmology,Webinar,Cardiology,North America,2024-01-18,Completed,MedEd Team C
+P047,Foundations of Cardiology,Webinar,Ophthalmology,Middle East & Africa,2025-06-25,Active,MedEd Team C
+P048,Masterclass in Immunology,Self-paced eLearning,Infectious Disease,Middle East & Africa,2024-05-03,Completed,MedEd Team A
+P049,Essentials of Neurology,Workshop,Ophthalmology,Asia Pacific,2024-05-06,Completed,MedEd Team A
+P050,Essentials of Cardiology,Virtual Symposium,Oncology,North America,2023-04-24,Active,MedEd Team C
+P051,Updates in Immunology,Self-paced eLearning,Immunology,Europe,2023-04-17,Planned,MedEd Team A
+P052,Masterclass in Neurology,Certification Course,Cardiology,Asia Pacific,2024-04-14,Completed,MedEd Team C
+P053,Foundations of Infectious Disease,Virtual Symposium,Immunology,Middle East & Africa,2023-06-10,Planned,MedEd Team A
+P054,Foundations of Oncology,Virtual Symposium,Neurology,Asia Pacific,2024-02-28,Archived,MedEd Team B
+P055,Advanced Infectious Disease,Workshop,Neurology,Middle East & Africa,2024-02-15,Completed,MedEd Team C
+P056,Masterclass in Oncology,Webinar,Infectious Disease,Latin America,2024-10-20,Planned,MedEd Team B
+P057,Foundations of Immunology,Self-paced eLearning,Infectious Disease,North America,2024-02-11,Active,MedEd Team A
+P058,Updates in Infectious Disease,Certification Course,Cardiology,Latin America,2023-01-16,Active,MedEd Team A
+P059,Advanced Cardiology,Webinar,Immunology,North America,2025-06-23,Active,MedEd Team C
+P060,Essentials of Neurology,Webinar,Immunology,Europe,2024-07-20,Active,MedEd Team A

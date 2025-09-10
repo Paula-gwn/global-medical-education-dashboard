@@ -1,0 +1,501 @@
+workflow_id,workflow_name,run_datetime,status,duration_seconds,records_processed
+WF001,Nightly Data Refresh,2025-06-01T00:00:00,Success,204,4918
+WF001,Nightly Data Refresh,2025-06-02T00:00:00,Failed,165,4059
+WF001,Nightly Data Refresh,2025-06-03T00:00:00,Success,112,6406
+WF001,Nightly Data Refresh,2025-06-04T00:00:00,Success,153,4886
+WF001,Nightly Data Refresh,2025-06-05T00:00:00,Success,144,5739
+WF001,Nightly Data Refresh,2025-06-06T00:00:00,Success,199,7188
+WF001,Nightly Data Refresh,2025-06-07T00:00:00,Success,141,2568
+WF001,Nightly Data Refresh,2025-06-08T00:00:00,Success,217,8532
+WF001,Nightly Data Refresh,2025-06-09T00:00:00,Success,150,5588
+WF001,Nightly Data Refresh,2025-06-10T00:00:00,Success,216,6255
+WF001,Nightly Data Refresh,2025-06-11T00:00:00,Success,210,6108
+WF001,Nightly Data Refresh,2025-06-12T00:00:00,Success,242,3814
+WF001,Nightly Data Refresh,2025-06-13T00:00:00,Success,209,2754
+WF001,Nightly Data Refresh,2025-06-14T00:00:00,Success,113,3653
+WF001,Nightly Data Refresh,2025-06-15T00:00:00,Success,85,3441
+WF001,Nightly Data Refresh,2025-06-16T00:00:00,Success,140,5033
+WF001,Nightly Data Refresh,2025-06-17T00:00:00,Success,174,4433
+WF001,Nightly Data Refresh,2025-06-18T00:00:00,Success,160,6288
+WF001,Nightly Data Refresh,2025-06-19T00:00:00,Success,175,6977
+WF001,Nightly Data Refresh,2025-06-20T00:00:00,Success,154,4009
+WF001,Nightly Data Refresh,2025-06-21T00:00:00,Success,190,6596
+WF001,Nightly Data Refresh,2025-06-22T00:00:00,Success,179,3893
+WF001,Nightly Data Refresh,2025-06-23T00:00:00,Success,202,5649
+WF001,Nightly Data Refresh,2025-06-24T00:00:00,Success,229,4813
+WF001,Nightly Data Refresh,2025-06-25T00:00:00,Success,163,3616
+WF001,Nightly Data Refresh,2025-06-26T00:00:00,Success,252,3679
+WF001,Nightly Data Refresh,2025-06-27T00:00:00,Success,147,3718
+WF001,Nightly Data Refresh,2025-06-28T00:00:00,Success,191,4341
+WF001,Nightly Data Refresh,2025-06-29T00:00:00,Success,166,6300
+WF001,Nightly Data Refresh,2025-06-30T00:00:00,Success,208,7332
+WF001,Nightly Data Refresh,2025-07-01T00:00:00,Success,171,6528
+WF001,Nightly Data Refresh,2025-07-02T00:00:00,Partial,162,5366
+WF001,Nightly Data Refresh,2025-07-03T00:00:00,Success,255,4485
+WF001,Nightly Data Refresh,2025-07-04T00:00:00,Success,206,4151
+WF001,Nightly Data Refresh,2025-07-05T00:00:00,Success,129,6018
+WF001,Nightly Data Refresh,2025-07-06T00:00:00,Success,239,4785
+WF001,Nightly Data Refresh,2025-07-07T00:00:00,Success,184,4771
+WF001,Nightly Data Refresh,2025-07-08T00:00:00,Success,112,6515
+WF001,Nightly Data Refresh,2025-07-09T00:00:00,Success,148,4743
+WF001,Nightly Data Refresh,2025-07-10T00:00:00,Success,232,6458
+WF001,Nightly Data Refresh,2025-07-11T00:00:00,Success,127,5853
+WF001,Nightly Data Refresh,2025-07-12T00:00:00,Partial,137,4452
+WF001,Nightly Data Refresh,2025-07-13T00:00:00,Success,191,4539
+WF001,Nightly Data Refresh,2025-07-14T00:00:00,Success,148,5395
+WF001,Nightly Data Refresh,2025-07-15T00:00:00,Success,193,4696
+WF001,Nightly Data Refresh,2025-07-16T00:00:00,Success,230,4796
+WF001,Nightly Data Refresh,2025-07-17T00:00:00,Success,127,2295
+WF001,Nightly Data Refresh,2025-07-18T00:00:00,Success,258,6076
+WF001,Nightly Data Refresh,2025-07-19T00:00:00,Success,170,5691
+WF001,Nightly Data Refresh,2025-07-20T00:00:00,Success,198,4585
+WF001,Nightly Data Refresh,2025-07-21T00:00:00,Success,156,5218
+WF001,Nightly Data Refresh,2025-07-22T00:00:00,Success,139,6001
+WF001,Nightly Data Refresh,2025-07-23T00:00:00,Partial,104,5363
+WF001,Nightly Data Refresh,2025-07-24T00:00:00,Success,201,4654
+WF001,Nightly Data Refresh,2025-07-25T00:00:00,Success,203,5562
+WF001,Nightly Data Refresh,2025-07-26T00:00:00,Success,203,5324
+WF001,Nightly Data Refresh,2025-07-27T00:00:00,Success,188,6266
+WF001,Nightly Data Refresh,2025-07-28T00:00:00,Success,172,3654
+WF001,Nightly Data Refresh,2025-07-29T00:00:00,Success,198,5422
+WF001,Nightly Data Refresh,2025-07-30T00:00:00,Success,185,4703
+WF001,Nightly Data Refresh,2025-07-31T00:00:00,Success,174,7127
+WF001,Nightly Data Refresh,2025-08-01T00:00:00,Success,234,2799
+WF001,Nightly Data Refresh,2025-08-02T00:00:00,Success,221,4607
+WF001,Nightly Data Refresh,2025-08-03T00:00:00,Success,150,4021
+WF001,Nightly Data Refresh,2025-08-04T00:00:00,Success,121,5100
+WF001,Nightly Data Refresh,2025-08-05T00:00:00,Success,219,7092
+WF001,Nightly Data Refresh,2025-08-06T00:00:00,Success,122,5617
+WF001,Nightly Data Refresh,2025-08-07T00:00:00,Success,182,4551
+WF001,Nightly Data Refresh,2025-08-08T00:00:00,Success,179,6249
+WF001,Nightly Data Refresh,2025-08-09T00:00:00,Success,169,5686
+WF001,Nightly Data Refresh,2025-08-10T00:00:00,Success,155,5379
+WF001,Nightly Data Refresh,2025-08-11T00:00:00,Success,174,6601
+WF001,Nightly Data Refresh,2025-08-12T00:00:00,Success,167,3967
+WF001,Nightly Data Refresh,2025-08-13T00:00:00,Success,205,5990
+WF001,Nightly Data Refresh,2025-08-14T00:00:00,Success,235,7205
+WF001,Nightly Data Refresh,2025-08-15T00:00:00,Success,147,6265
+WF001,Nightly Data Refresh,2025-08-16T00:00:00,Success,148,4724
+WF001,Nightly Data Refresh,2025-08-17T00:00:00,Success,159,4755
+WF001,Nightly Data Refresh,2025-08-18T00:00:00,Success,143,5294
+WF001,Nightly Data Refresh,2025-08-19T00:00:00,Partial,136,4610
+WF001,Nightly Data Refresh,2025-08-20T00:00:00,Success,135,4941
+WF001,Nightly Data Refresh,2025-08-21T00:00:00,Success,190,5198
+WF001,Nightly Data Refresh,2025-08-22T00:00:00,Success,183,4210
+WF001,Nightly Data Refresh,2025-08-23T00:00:00,Success,204,6797
+WF001,Nightly Data Refresh,2025-08-24T00:00:00,Success,168,3458
+WF001,Nightly Data Refresh,2025-08-25T00:00:00,Success,169,4305
+WF001,Nightly Data Refresh,2025-08-26T00:00:00,Success,227,6769
+WF001,Nightly Data Refresh,2025-08-27T00:00:00,Success,208,3461
+WF001,Nightly Data Refresh,2025-08-28T00:00:00,Success,227,7063
+WF001,Nightly Data Refresh,2025-08-29T00:00:00,Success,155,7219
+WF001,Nightly Data Refresh,2025-08-30T00:00:00,Failed,167,4020
+WF001,Nightly Data Refresh,2025-08-31T00:00:00,Partial,276,7029
+WF001,Nightly Data Refresh,2025-09-01T00:00:00,Success,187,6163
+WF001,Nightly Data Refresh,2025-09-02T00:00:00,Success,179,6001
+WF001,Nightly Data Refresh,2025-09-03T00:00:00,Success,107,6559
+WF001,Nightly Data Refresh,2025-09-04T00:00:00,Success,174,5232
+WF001,Nightly Data Refresh,2025-09-05T00:00:00,Success,235,4680
+WF001,Nightly Data Refresh,2025-09-06T00:00:00,Success,173,3754
+WF001,Nightly Data Refresh,2025-09-07T00:00:00,Success,196,7139
+WF001,Nightly Data Refresh,2025-09-08T00:00:00,Success,145,4598
+WF002,Survey Ingestion,2025-06-01T00:00:00,Success,215,6827
+WF002,Survey Ingestion,2025-06-02T00:00:00,Success,177,6508
+WF002,Survey Ingestion,2025-06-03T00:00:00,Success,203,5502
+WF002,Survey Ingestion,2025-06-04T00:00:00,Success,231,5977
+WF002,Survey Ingestion,2025-06-05T00:00:00,Success,156,3957
+WF002,Survey Ingestion,2025-06-06T00:00:00,Partial,205,4238
+WF002,Survey Ingestion,2025-06-07T00:00:00,Success,213,5401
+WF002,Survey Ingestion,2025-06-08T00:00:00,Success,160,6131
+WF002,Survey Ingestion,2025-06-09T00:00:00,Success,163,6408
+WF002,Survey Ingestion,2025-06-10T00:00:00,Success,188,6229
+WF002,Survey Ingestion,2025-06-11T00:00:00,Success,164,4900
+WF002,Survey Ingestion,2025-06-12T00:00:00,Success,145,5400
+WF002,Survey Ingestion,2025-06-13T00:00:00,Success,249,2620
+WF002,Survey Ingestion,2025-06-14T00:00:00,Success,155,3179
+WF002,Survey Ingestion,2025-06-15T00:00:00,Success,169,5551
+WF002,Survey Ingestion,2025-06-16T00:00:00,Success,186,5514
+WF002,Survey Ingestion,2025-06-17T00:00:00,Success,194,6881
+WF002,Survey Ingestion,2025-06-18T00:00:00,Success,147,4009
+WF002,Survey Ingestion,2025-06-19T00:00:00,Success,166,4292
+WF002,Survey Ingestion,2025-06-20T00:00:00,Success,235,4613
+WF002,Survey Ingestion,2025-06-21T00:00:00,Success,190,5478
+WF002,Survey Ingestion,2025-06-22T00:00:00,Success,226,5983
+WF002,Survey Ingestion,2025-06-23T00:00:00,Success,156,8007
+WF002,Survey Ingestion,2025-06-24T00:00:00,Success,166,4528
+WF002,Survey Ingestion,2025-06-25T00:00:00,Success,144,5792
+WF002,Survey Ingestion,2025-06-26T00:00:00,Success,243,2838
+WF002,Survey Ingestion,2025-06-27T00:00:00,Success,173,7741
+WF002,Survey Ingestion,2025-06-28T00:00:00,Success,224,4096
+WF002,Survey Ingestion,2025-06-29T00:00:00,Partial,200,4127
+WF002,Survey Ingestion,2025-06-30T00:00:00,Success,192,3881
+WF002,Survey Ingestion,2025-07-01T00:00:00,Success,160,5009
+WF002,Survey Ingestion,2025-07-02T00:00:00,Success,256,5306
+WF002,Survey Ingestion,2025-07-03T00:00:00,Success,173,3389
+WF002,Survey Ingestion,2025-07-04T00:00:00,Success,223,3364
+WF002,Survey Ingestion,2025-07-05T00:00:00,Success,225,2334
+WF002,Survey Ingestion,2025-07-06T00:00:00,Failed,218,5351
+WF002,Survey Ingestion,2025-07-07T00:00:00,Success,272,5503
+WF002,Survey Ingestion,2025-07-08T00:00:00,Partial,216,2332
+WF002,Survey Ingestion,2025-07-09T00:00:00,Success,151,3209
+WF002,Survey Ingestion,2025-07-10T00:00:00,Success,199,4520
+WF002,Survey Ingestion,2025-07-11T00:00:00,Success,239,3946
+WF002,Survey Ingestion,2025-07-12T00:00:00,Success,108,4411
+WF002,Survey Ingestion,2025-07-13T00:00:00,Success,209,5574
+WF002,Survey Ingestion,2025-07-14T00:00:00,Success,167,6670
+WF002,Survey Ingestion,2025-07-15T00:00:00,Success,215,5481
+WF002,Survey Ingestion,2025-07-16T00:00:00,Success,134,3870
+WF002,Survey Ingestion,2025-07-17T00:00:00,Success,104,4874
+WF002,Survey Ingestion,2025-07-18T00:00:00,Success,187,4635
+WF002,Survey Ingestion,2025-07-19T00:00:00,Partial,146,5710
+WF002,Survey Ingestion,2025-07-20T00:00:00,Success,189,5348
+WF002,Survey Ingestion,2025-07-21T00:00:00,Success,119,3825
+WF002,Survey Ingestion,2025-07-22T00:00:00,Success,213,4569
+WF002,Survey Ingestion,2025-07-23T00:00:00,Success,199,4966
+WF002,Survey Ingestion,2025-07-24T00:00:00,Success,158,5275
+WF002,Survey Ingestion,2025-07-25T00:00:00,Success,237,3768
+WF002,Survey Ingestion,2025-07-26T00:00:00,Success,198,2798
+WF002,Survey Ingestion,2025-07-27T00:00:00,Success,206,5875
+WF002,Survey Ingestion,2025-07-28T00:00:00,Success,211,4729
+WF002,Survey Ingestion,2025-07-29T00:00:00,Success,219,4259
+WF002,Survey Ingestion,2025-07-30T00:00:00,Success,173,5354
+WF002,Survey Ingestion,2025-07-31T00:00:00,Success,182,4377
+WF002,Survey Ingestion,2025-08-01T00:00:00,Success,197,4395
+WF002,Survey Ingestion,2025-08-02T00:00:00,Success,140,3351
+WF002,Survey Ingestion,2025-08-03T00:00:00,Success,210,6605
+WF002,Survey Ingestion,2025-08-04T00:00:00,Success,239,2220
+WF002,Survey Ingestion,2025-08-05T00:00:00,Success,102,2759
+WF002,Survey Ingestion,2025-08-06T00:00:00,Success,119,4247
+WF002,Survey Ingestion,2025-08-07T00:00:00,Success,198,4107
+WF002,Survey Ingestion,2025-08-08T00:00:00,Success,223,7973
+WF002,Survey Ingestion,2025-08-09T00:00:00,Success,87,3367
+WF002,Survey Ingestion,2025-08-10T00:00:00,Failed,209,7294
+WF002,Survey Ingestion,2025-08-11T00:00:00,Success,105,5788
+WF002,Survey Ingestion,2025-08-12T00:00:00,Success,163,3974
+WF002,Survey Ingestion,2025-08-13T00:00:00,Success,194,6236
+WF002,Survey Ingestion,2025-08-14T00:00:00,Success,172,4325
+WF002,Survey Ingestion,2025-08-15T00:00:00,Success,189,5497
+WF002,Survey Ingestion,2025-08-16T00:00:00,Success,88,4899
+WF002,Survey Ingestion,2025-08-17T00:00:00,Success,314,5370
+WF002,Survey Ingestion,2025-08-18T00:00:00,Success,212,5892
+WF002,Survey Ingestion,2025-08-19T00:00:00,Success,214,6352
+WF002,Survey Ingestion,2025-08-20T00:00:00,Success,224,8270
+WF002,Survey Ingestion,2025-08-21T00:00:00,Partial,201,4304
+WF002,Survey Ingestion,2025-08-22T00:00:00,Success,217,3153
+WF002,Survey Ingestion,2025-08-23T00:00:00,Success,195,6824
+WF002,Survey Ingestion,2025-08-24T00:00:00,Success,194,4568
+WF002,Survey Ingestion,2025-08-25T00:00:00,Success,218,7012
+WF002,Survey Ingestion,2025-08-26T00:00:00,Success,174,6729
+WF002,Survey Ingestion,2025-08-27T00:00:00,Success,205,4748
+WF002,Survey Ingestion,2025-08-28T00:00:00,Success,200,5253
+WF002,Survey Ingestion,2025-08-29T00:00:00,Failed,245,6222
+WF002,Survey Ingestion,2025-08-30T00:00:00,Success,94,3327
+WF002,Survey Ingestion,2025-08-31T00:00:00,Success,181,3877
+WF002,Survey Ingestion,2025-09-01T00:00:00,Success,174,5402
+WF002,Survey Ingestion,2025-09-02T00:00:00,Success,175,6286
+WF002,Survey Ingestion,2025-09-03T00:00:00,Success,158,6501
+WF002,Survey Ingestion,2025-09-04T00:00:00,Success,76,6011
+WF002,Survey Ingestion,2025-09-05T00:00:00,Success,222,4443
+WF002,Survey Ingestion,2025-09-06T00:00:00,Success,145,6424
+WF002,Survey Ingestion,2025-09-07T00:00:00,Success,267,5964
+WF002,Survey Ingestion,2025-09-08T00:00:00,Success,190,4607
+WF003,Enrollments Sync,2025-06-01T00:00:00,Success,150,5893
+WF003,Enrollments Sync,2025-06-02T00:00:00,Success,170,4319
+WF003,Enrollments Sync,2025-06-03T00:00:00,Success,185,4153
+WF003,Enrollments Sync,2025-06-04T00:00:00,Success,239,4443
+WF003,Enrollments Sync,2025-06-05T00:00:00,Success,149,5059
+WF003,Enrollments Sync,2025-06-06T00:00:00,Success,264,5312
+WF003,Enrollments Sync,2025-06-07T00:00:00,Success,184,5079
+WF003,Enrollments Sync,2025-06-08T00:00:00,Success,150,5659
+WF003,Enrollments Sync,2025-06-09T00:00:00,Success,158,6505
+WF003,Enrollments Sync,2025-06-10T00:00:00,Success,234,5167
+WF003,Enrollments Sync,2025-06-11T00:00:00,Success,144,3369
+WF003,Enrollments Sync,2025-06-12T00:00:00,Success,190,4031
+WF003,Enrollments Sync,2025-06-13T00:00:00,Success,161,2837
+WF003,Enrollments Sync,2025-06-14T00:00:00,Success,215,5503
+WF003,Enrollments Sync,2025-06-15T00:00:00,Success,230,4727
+WF003,Enrollments Sync,2025-06-16T00:00:00,Success,174,3517
+WF003,Enrollments Sync,2025-06-17T00:00:00,Partial,196,3802
+WF003,Enrollments Sync,2025-06-18T00:00:00,Success,123,6616
+WF003,Enrollments Sync,2025-06-19T00:00:00,Success,191,3689
+WF003,Enrollments Sync,2025-06-20T00:00:00,Success,239,4070
+WF003,Enrollments Sync,2025-06-21T00:00:00,Success,232,5128
+WF003,Enrollments Sync,2025-06-22T00:00:00,Success,218,3513
+WF003,Enrollments Sync,2025-06-23T00:00:00,Success,140,3360
+WF003,Enrollments Sync,2025-06-24T00:00:00,Success,223,3517
+WF003,Enrollments Sync,2025-06-25T00:00:00,Success,256,4045
+WF003,Enrollments Sync,2025-06-26T00:00:00,Success,177,4661
+WF003,Enrollments Sync,2025-06-27T00:00:00,Success,188,3833
+WF003,Enrollments Sync,2025-06-28T00:00:00,Success,178,4451
+WF003,Enrollments Sync,2025-06-29T00:00:00,Success,172,4310
+WF003,Enrollments Sync,2025-06-30T00:00:00,Success,159,2352
+WF003,Enrollments Sync,2025-07-01T00:00:00,Success,261,6954
+WF003,Enrollments Sync,2025-07-02T00:00:00,Success,130,2508
+WF003,Enrollments Sync,2025-07-03T00:00:00,Success,154,5482
+WF003,Enrollments Sync,2025-07-04T00:00:00,Success,234,3901
+WF003,Enrollments Sync,2025-07-05T00:00:00,Success,174,6185
+WF003,Enrollments Sync,2025-07-06T00:00:00,Success,125,5485
+WF003,Enrollments Sync,2025-07-07T00:00:00,Success,221,5788
+WF003,Enrollments Sync,2025-07-08T00:00:00,Success,138,5160
+WF003,Enrollments Sync,2025-07-09T00:00:00,Success,275,1358
+WF003,Enrollments Sync,2025-07-10T00:00:00,Success,188,6842
+WF003,Enrollments Sync,2025-07-11T00:00:00,Success,89,4131
+WF003,Enrollments Sync,2025-07-12T00:00:00,Failed,241,6242
+WF003,Enrollments Sync,2025-07-13T00:00:00,Success,183,4991
+WF003,Enrollments Sync,2025-07-14T00:00:00,Success,148,7506
+WF003,Enrollments Sync,2025-07-15T00:00:00,Partial,248,4691
+WF003,Enrollments Sync,2025-07-16T00:00:00,Failed,177,2814
+WF003,Enrollments Sync,2025-07-17T00:00:00,Success,236,3167
+WF003,Enrollments Sync,2025-07-18T00:00:00,Success,196,4496
+WF003,Enrollments Sync,2025-07-19T00:00:00,Success,280,5006
+WF003,Enrollments Sync,2025-07-20T00:00:00,Success,203,2661
+WF003,Enrollments Sync,2025-07-21T00:00:00,Success,137,4808
+WF003,Enrollments Sync,2025-07-22T00:00:00,Success,144,4801
+WF003,Enrollments Sync,2025-07-23T00:00:00,Success,182,4675
+WF003,Enrollments Sync,2025-07-24T00:00:00,Success,166,4696
+WF003,Enrollments Sync,2025-07-25T00:00:00,Success,130,3495
+WF003,Enrollments Sync,2025-07-26T00:00:00,Success,102,4617
+WF003,Enrollments Sync,2025-07-27T00:00:00,Success,194,5279
+WF003,Enrollments Sync,2025-07-28T00:00:00,Success,104,4141
+WF003,Enrollments Sync,2025-07-29T00:00:00,Success,116,4741
+WF003,Enrollments Sync,2025-07-30T00:00:00,Success,218,7242
+WF003,Enrollments Sync,2025-07-31T00:00:00,Success,145,4503
+WF003,Enrollments Sync,2025-08-01T00:00:00,Success,147,5922
+WF003,Enrollments Sync,2025-08-02T00:00:00,Success,183,5263
+WF003,Enrollments Sync,2025-08-03T00:00:00,Success,200,6746
+WF003,Enrollments Sync,2025-08-04T00:00:00,Partial,161,5992
+WF003,Enrollments Sync,2025-08-05T00:00:00,Success,184,6117
+WF003,Enrollments Sync,2025-08-06T00:00:00,Success,259,3789
+WF003,Enrollments Sync,2025-08-07T00:00:00,Success,127,3589
+WF003,Enrollments Sync,2025-08-08T00:00:00,Success,235,4475
+WF003,Enrollments Sync,2025-08-09T00:00:00,Success,121,4507
+WF003,Enrollments Sync,2025-08-10T00:00:00,Success,148,5381
+WF003,Enrollments Sync,2025-08-11T00:00:00,Success,185,4751
+WF003,Enrollments Sync,2025-08-12T00:00:00,Success,184,3098
+WF003,Enrollments Sync,2025-08-13T00:00:00,Partial,146,4341
+WF003,Enrollments Sync,2025-08-14T00:00:00,Success,236,2824
+WF003,Enrollments Sync,2025-08-15T00:00:00,Success,123,6094
+WF003,Enrollments Sync,2025-08-16T00:00:00,Success,108,4875
+WF003,Enrollments Sync,2025-08-17T00:00:00,Success,183,4634
+WF003,Enrollments Sync,2025-08-18T00:00:00,Success,127,3811
+WF003,Enrollments Sync,2025-08-19T00:00:00,Success,225,4808
+WF003,Enrollments Sync,2025-08-20T00:00:00,Success,217,7306
+WF003,Enrollments Sync,2025-08-21T00:00:00,Partial,245,5025
+WF003,Enrollments Sync,2025-08-22T00:00:00,Success,186,5153
+WF003,Enrollments Sync,2025-08-23T00:00:00,Success,145,7052
+WF003,Enrollments Sync,2025-08-24T00:00:00,Success,220,5585
+WF003,Enrollments Sync,2025-08-25T00:00:00,Success,237,4684
+WF003,Enrollments Sync,2025-08-26T00:00:00,Success,174,4572
+WF003,Enrollments Sync,2025-08-27T00:00:00,Partial,160,3848
+WF003,Enrollments Sync,2025-08-28T00:00:00,Success,172,6345
+WF003,Enrollments Sync,2025-08-29T00:00:00,Success,200,4246
+WF003,Enrollments Sync,2025-08-30T00:00:00,Success,218,6604
+WF003,Enrollments Sync,2025-08-31T00:00:00,Success,191,6443
+WF003,Enrollments Sync,2025-09-01T00:00:00,Success,190,4049
+WF003,Enrollments Sync,2025-09-02T00:00:00,Success,182,4850
+WF003,Enrollments Sync,2025-09-03T00:00:00,Success,152,4088
+WF003,Enrollments Sync,2025-09-04T00:00:00,Success,213,3073
+WF003,Enrollments Sync,2025-09-05T00:00:00,Success,222,2223
+WF003,Enrollments Sync,2025-09-06T00:00:00,Success,167,5413
+WF003,Enrollments Sync,2025-09-07T00:00:00,Success,287,5471
+WF003,Enrollments Sync,2025-09-08T00:00:00,Success,177,3161
+WF004,DQ Checks Pipeline,2025-06-01T00:00:00,Success,109,2576
+WF004,DQ Checks Pipeline,2025-06-02T00:00:00,Success,233,5375
+WF004,DQ Checks Pipeline,2025-06-03T00:00:00,Success,180,4866
+WF004,DQ Checks Pipeline,2025-06-04T00:00:00,Success,249,6735
+WF004,DQ Checks Pipeline,2025-06-05T00:00:00,Success,181,5490
+WF004,DQ Checks Pipeline,2025-06-06T00:00:00,Success,147,4826
+WF004,DQ Checks Pipeline,2025-06-07T00:00:00,Success,135,6422
+WF004,DQ Checks Pipeline,2025-06-08T00:00:00,Success,162,9494
+WF004,DQ Checks Pipeline,2025-06-09T00:00:00,Success,151,5028
+WF004,DQ Checks Pipeline,2025-06-10T00:00:00,Success,224,3585
+WF004,DQ Checks Pipeline,2025-06-11T00:00:00,Success,206,4211
+WF004,DQ Checks Pipeline,2025-06-12T00:00:00,Success,164,6203
+WF004,DQ Checks Pipeline,2025-06-13T00:00:00,Success,216,3480
+WF004,DQ Checks Pipeline,2025-06-14T00:00:00,Success,157,6069
+WF004,DQ Checks Pipeline,2025-06-15T00:00:00,Success,119,2523
+WF004,DQ Checks Pipeline,2025-06-16T00:00:00,Success,103,4151
+WF004,DQ Checks Pipeline,2025-06-17T00:00:00,Success,153,5298
+WF004,DQ Checks Pipeline,2025-06-18T00:00:00,Success,232,6302
+WF004,DQ Checks Pipeline,2025-06-19T00:00:00,Success,229,5963
+WF004,DQ Checks Pipeline,2025-06-20T00:00:00,Success,228,4845
+WF004,DQ Checks Pipeline,2025-06-21T00:00:00,Success,169,6651
+WF004,DQ Checks Pipeline,2025-06-22T00:00:00,Success,224,3066
+WF004,DQ Checks Pipeline,2025-06-23T00:00:00,Success,190,3567
+WF004,DQ Checks Pipeline,2025-06-24T00:00:00,Success,190,6773
+WF004,DQ Checks Pipeline,2025-06-25T00:00:00,Partial,133,8817
+WF004,DQ Checks Pipeline,2025-06-26T00:00:00,Success,177,4969
+WF004,DQ Checks Pipeline,2025-06-27T00:00:00,Success,215,5241
+WF004,DQ Checks Pipeline,2025-06-28T00:00:00,Success,126,5092
+WF004,DQ Checks Pipeline,2025-06-29T00:00:00,Success,198,5407
+WF004,DQ Checks Pipeline,2025-06-30T00:00:00,Success,275,5898
+WF004,DQ Checks Pipeline,2025-07-01T00:00:00,Success,224,5187
+WF004,DQ Checks Pipeline,2025-07-02T00:00:00,Success,272,3629
+WF004,DQ Checks Pipeline,2025-07-03T00:00:00,Success,159,5371
+WF004,DQ Checks Pipeline,2025-07-04T00:00:00,Success,169,5842
+WF004,DQ Checks Pipeline,2025-07-05T00:00:00,Success,221,3141
+WF004,DQ Checks Pipeline,2025-07-06T00:00:00,Success,123,6807
+WF004,DQ Checks Pipeline,2025-07-07T00:00:00,Success,200,6158
+WF004,DQ Checks Pipeline,2025-07-08T00:00:00,Success,150,3910
+WF004,DQ Checks Pipeline,2025-07-09T00:00:00,Success,95,6299
+WF004,DQ Checks Pipeline,2025-07-10T00:00:00,Success,192,1000
+WF004,DQ Checks Pipeline,2025-07-11T00:00:00,Success,230,3872
+WF004,DQ Checks Pipeline,2025-07-12T00:00:00,Success,193,7320
+WF004,DQ Checks Pipeline,2025-07-13T00:00:00,Success,152,6643
+WF004,DQ Checks Pipeline,2025-07-14T00:00:00,Success,156,5002
+WF004,DQ Checks Pipeline,2025-07-15T00:00:00,Failed,210,3906
+WF004,DQ Checks Pipeline,2025-07-16T00:00:00,Success,252,6261
+WF004,DQ Checks Pipeline,2025-07-17T00:00:00,Success,102,5679
+WF004,DQ Checks Pipeline,2025-07-18T00:00:00,Success,204,6947
+WF004,DQ Checks Pipeline,2025-07-19T00:00:00,Success,190,3220
+WF004,DQ Checks Pipeline,2025-07-20T00:00:00,Partial,231,6611
+WF004,DQ Checks Pipeline,2025-07-21T00:00:00,Success,117,3016
+WF004,DQ Checks Pipeline,2025-07-22T00:00:00,Success,230,1368
+WF004,DQ Checks Pipeline,2025-07-23T00:00:00,Success,164,3274
+WF004,DQ Checks Pipeline,2025-07-24T00:00:00,Success,203,3966
+WF004,DQ Checks Pipeline,2025-07-25T00:00:00,Success,120,5459
+WF004,DQ Checks Pipeline,2025-07-26T00:00:00,Success,148,2840
+WF004,DQ Checks Pipeline,2025-07-27T00:00:00,Success,215,4791
+WF004,DQ Checks Pipeline,2025-07-28T00:00:00,Success,160,4547
+WF004,DQ Checks Pipeline,2025-07-29T00:00:00,Success,228,2817
+WF004,DQ Checks Pipeline,2025-07-30T00:00:00,Success,290,6170
+WF004,DQ Checks Pipeline,2025-07-31T00:00:00,Success,237,5236
+WF004,DQ Checks Pipeline,2025-08-01T00:00:00,Success,189,5542
+WF004,DQ Checks Pipeline,2025-08-02T00:00:00,Success,211,4011
+WF004,DQ Checks Pipeline,2025-08-03T00:00:00,Success,163,4826
+WF004,DQ Checks Pipeline,2025-08-04T00:00:00,Success,222,5334
+WF004,DQ Checks Pipeline,2025-08-05T00:00:00,Success,149,4490
+WF004,DQ Checks Pipeline,2025-08-06T00:00:00,Partial,127,5897
+WF004,DQ Checks Pipeline,2025-08-07T00:00:00,Success,198,5725
+WF004,DQ Checks Pipeline,2025-08-08T00:00:00,Success,172,4463
+WF004,DQ Checks Pipeline,2025-08-09T00:00:00,Success,128,5864
+WF004,DQ Checks Pipeline,2025-08-10T00:00:00,Success,221,5132
+WF004,DQ Checks Pipeline,2025-08-11T00:00:00,Success,195,3719
+WF004,DQ Checks Pipeline,2025-08-12T00:00:00,Success,196,6123
+WF004,DQ Checks Pipeline,2025-08-13T00:00:00,Partial,214,3402
+WF004,DQ Checks Pipeline,2025-08-14T00:00:00,Success,166,5968
+WF004,DQ Checks Pipeline,2025-08-15T00:00:00,Success,60,6166
+WF004,DQ Checks Pipeline,2025-08-16T00:00:00,Success,221,6982
+WF004,DQ Checks Pipeline,2025-08-17T00:00:00,Success,152,6613
+WF004,DQ Checks Pipeline,2025-08-18T00:00:00,Success,138,4689
+WF004,DQ Checks Pipeline,2025-08-19T00:00:00,Success,228,5648
+WF004,DQ Checks Pipeline,2025-08-20T00:00:00,Success,127,3495
+WF004,DQ Checks Pipeline,2025-08-21T00:00:00,Success,156,5475
+WF004,DQ Checks Pipeline,2025-08-22T00:00:00,Success,221,2796
+WF004,DQ Checks Pipeline,2025-08-23T00:00:00,Success,199,4351
+WF004,DQ Checks Pipeline,2025-08-24T00:00:00,Success,230,3271
+WF004,DQ Checks Pipeline,2025-08-25T00:00:00,Success,134,6605
+WF004,DQ Checks Pipeline,2025-08-26T00:00:00,Success,258,2742
+WF004,DQ Checks Pipeline,2025-08-27T00:00:00,Success,193,4663
+WF004,DQ Checks Pipeline,2025-08-28T00:00:00,Success,163,3390
+WF004,DQ Checks Pipeline,2025-08-29T00:00:00,Success,162,5049
+WF004,DQ Checks Pipeline,2025-08-30T00:00:00,Success,101,5390
+WF004,DQ Checks Pipeline,2025-08-31T00:00:00,Success,274,1179
+WF004,DQ Checks Pipeline,2025-09-01T00:00:00,Success,154,4999
+WF004,DQ Checks Pipeline,2025-09-02T00:00:00,Success,212,3248
+WF004,DQ Checks Pipeline,2025-09-03T00:00:00,Failed,191,4701
+WF004,DQ Checks Pipeline,2025-09-04T00:00:00,Success,84,4989
+WF004,DQ Checks Pipeline,2025-09-05T00:00:00,Success,154,5238
+WF004,DQ Checks Pipeline,2025-09-06T00:00:00,Success,190,4905
+WF004,DQ Checks Pipeline,2025-09-07T00:00:00,Success,169,3989
+WF004,DQ Checks Pipeline,2025-09-08T00:00:00,Success,238,5213
+WF005,Assessment Scores Loader,2025-06-01T00:00:00,Success,166,4452
+WF005,Assessment Scores Loader,2025-06-02T00:00:00,Success,174,6283
+WF005,Assessment Scores Loader,2025-06-03T00:00:00,Success,127,5632
+WF005,Assessment Scores Loader,2025-06-04T00:00:00,Success,188,6655
+WF005,Assessment Scores Loader,2025-06-05T00:00:00,Success,148,4491
+WF005,Assessment Scores Loader,2025-06-06T00:00:00,Success,171,5233
+WF005,Assessment Scores Loader,2025-06-07T00:00:00,Success,142,6914
+WF005,Assessment Scores Loader,2025-06-08T00:00:00,Success,197,4274
+WF005,Assessment Scores Loader,2025-06-09T00:00:00,Success,225,5341
+WF005,Assessment Scores Loader,2025-06-10T00:00:00,Success,182,5210
+WF005,Assessment Scores Loader,2025-06-11T00:00:00,Failed,159,5999
+WF005,Assessment Scores Loader,2025-06-12T00:00:00,Success,207,4963
+WF005,Assessment Scores Loader,2025-06-13T00:00:00,Success,192,4439
+WF005,Assessment Scores Loader,2025-06-14T00:00:00,Success,243,6390
+WF005,Assessment Scores Loader,2025-06-15T00:00:00,Success,168,5301
+WF005,Assessment Scores Loader,2025-06-16T00:00:00,Success,196,4887
+WF005,Assessment Scores Loader,2025-06-17T00:00:00,Partial,239,4760
+WF005,Assessment Scores Loader,2025-06-18T00:00:00,Success,109,5017
+WF005,Assessment Scores Loader,2025-06-19T00:00:00,Success,178,6004
+WF005,Assessment Scores Loader,2025-06-20T00:00:00,Success,136,7623
+WF005,Assessment Scores Loader,2025-06-21T00:00:00,Success,149,3862
+WF005,Assessment Scores Loader,2025-06-22T00:00:00,Success,247,5478
+WF005,Assessment Scores Loader,2025-06-23T00:00:00,Success,209,5435
+WF005,Assessment Scores Loader,2025-06-24T00:00:00,Success,203,4571
+WF005,Assessment Scores Loader,2025-06-25T00:00:00,Success,199,5000
+WF005,Assessment Scores Loader,2025-06-26T00:00:00,Success,172,4561
+WF005,Assessment Scores Loader,2025-06-27T00:00:00,Success,130,5351
+WF005,Assessment Scores Loader,2025-06-28T00:00:00,Success,236,4926
+WF005,Assessment Scores Loader,2025-06-29T00:00:00,Success,82,3824
+WF005,Assessment Scores Loader,2025-06-30T00:00:00,Success,201,6118
+WF005,Assessment Scores Loader,2025-07-01T00:00:00,Success,116,6314
+WF005,Assessment Scores Loader,2025-07-02T00:00:00,Success,153,2739
+WF005,Assessment Scores Loader,2025-07-03T00:00:00,Success,186,5091
+WF005,Assessment Scores Loader,2025-07-04T00:00:00,Success,242,3607
+WF005,Assessment Scores Loader,2025-07-05T00:00:00,Success,236,5450
+WF005,Assessment Scores Loader,2025-07-06T00:00:00,Success,158,5280
+WF005,Assessment Scores Loader,2025-07-07T00:00:00,Success,90,4336
+WF005,Assessment Scores Loader,2025-07-08T00:00:00,Success,134,4312
+WF005,Assessment Scores Loader,2025-07-09T00:00:00,Partial,199,3650
+WF005,Assessment Scores Loader,2025-07-10T00:00:00,Success,185,5643
+WF005,Assessment Scores Loader,2025-07-11T00:00:00,Failed,217,3990
+WF005,Assessment Scores Loader,2025-07-12T00:00:00,Success,163,4163
+WF005,Assessment Scores Loader,2025-07-13T00:00:00,Success,224,3405
+WF005,Assessment Scores Loader,2025-07-14T00:00:00,Success,187,3197
+WF005,Assessment Scores Loader,2025-07-15T00:00:00,Partial,187,7035
+WF005,Assessment Scores Loader,2025-07-16T00:00:00,Success,193,4402
+WF005,Assessment Scores Loader,2025-07-17T00:00:00,Success,113,3515
+WF005,Assessment Scores Loader,2025-07-18T00:00:00,Success,163,4938
+WF005,Assessment Scores Loader,2025-07-19T00:00:00,Success,200,6463
+WF005,Assessment Scores Loader,2025-07-20T00:00:00,Success,186,7912
+WF005,Assessment Scores Loader,2025-07-21T00:00:00,Success,249,4832
+WF005,Assessment Scores Loader,2025-07-22T00:00:00,Success,213,2648
+WF005,Assessment Scores Loader,2025-07-23T00:00:00,Success,177,4614
+WF005,Assessment Scores Loader,2025-07-24T00:00:00,Success,108,7566
+WF005,Assessment Scores Loader,2025-07-25T00:00:00,Success,196,6273
+WF005,Assessment Scores Loader,2025-07-26T00:00:00,Success,238,4328
+WF005,Assessment Scores Loader,2025-07-27T00:00:00,Success,155,4859
+WF005,Assessment Scores Loader,2025-07-28T00:00:00,Success,174,4024
+WF005,Assessment Scores Loader,2025-07-29T00:00:00,Success,137,5800
+WF005,Assessment Scores Loader,2025-07-30T00:00:00,Success,222,5370
+WF005,Assessment Scores Loader,2025-07-31T00:00:00,Success,258,4517
+WF005,Assessment Scores Loader,2025-08-01T00:00:00,Failed,205,5782
+WF005,Assessment Scores Loader,2025-08-02T00:00:00,Success,166,4108
+WF005,Assessment Scores Loader,2025-08-03T00:00:00,Success,245,6394
+WF005,Assessment Scores Loader,2025-08-04T00:00:00,Success,263,3297
+WF005,Assessment Scores Loader,2025-08-05T00:00:00,Success,128,3626
+WF005,Assessment Scores Loader,2025-08-06T00:00:00,Success,141,5587
+WF005,Assessment Scores Loader,2025-08-07T00:00:00,Success,195,3319
+WF005,Assessment Scores Loader,2025-08-08T00:00:00,Success,85,5937
+WF005,Assessment Scores Loader,2025-08-09T00:00:00,Success,120,5866
+WF005,Assessment Scores Loader,2025-08-10T00:00:00,Success,184,5183
+WF005,Assessment Scores Loader,2025-08-11T00:00:00,Success,211,3585
+WF005,Assessment Scores Loader,2025-08-12T00:00:00,Success,188,6317
+WF005,Assessment Scores Loader,2025-08-13T00:00:00,Success,143,5665
+WF005,Assessment Scores Loader,2025-08-14T00:00:00,Success,187,4153
+WF005,Assessment Scores Loader,2025-08-15T00:00:00,Partial,188,3430
+WF005,Assessment Scores Loader,2025-08-16T00:00:00,Success,185,4164
+WF005,Assessment Scores Loader,2025-08-17T00:00:00,Success,195,5153
+WF005,Assessment Scores Loader,2025-08-18T00:00:00,Success,243,5700
+WF005,Assessment Scores Loader,2025-08-19T00:00:00,Success,153,6247
+WF005,Assessment Scores Loader,2025-08-20T00:00:00,Success,215,4520
+WF005,Assessment Scores Loader,2025-08-21T00:00:00,Success,259,5792
+WF005,Assessment Scores Loader,2025-08-22T00:00:00,Success,239,6978
+WF005,Assessment Scores Loader,2025-08-23T00:00:00,Success,205,5597
+WF005,Assessment Scores Loader,2025-08-24T00:00:00,Success,228,6663
+WF005,Assessment Scores Loader,2025-08-25T00:00:00,Success,176,5257
+WF005,Assessment Scores Loader,2025-08-26T00:00:00,Success,172,4690
+WF005,Assessment Scores Loader,2025-08-27T00:00:00,Partial,273,3363
+WF005,Assessment Scores Loader,2025-08-28T00:00:00,Success,111,3639
+WF005,Assessment Scores Loader,2025-08-29T00:00:00,Success,167,5894
+WF005,Assessment Scores Loader,2025-08-30T00:00:00,Success,181,4798
+WF005,Assessment Scores Loader,2025-08-31T00:00:00,Partial,211,5107
+WF005,Assessment Scores Loader,2025-09-01T00:00:00,Success,154,2556
+WF005,Assessment Scores Loader,2025-09-02T00:00:00,Success,167,6374
+WF005,Assessment Scores Loader,2025-09-03T00:00:00,Success,160,6373
+WF005,Assessment Scores Loader,2025-09-04T00:00:00,Success,185,3674
+WF005,Assessment Scores Loader,2025-09-05T00:00:00,Success,124,7608
+WF005,Assessment Scores Loader,2025-09-06T00:00:00,Success,144,4350
+WF005,Assessment Scores Loader,2025-09-07T00:00:00,Partial,229,2573
+WF005,Assessment Scores Loader,2025-09-08T00:00:00,Success,125,4933
