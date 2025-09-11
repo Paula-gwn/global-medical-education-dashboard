@@ -6,7 +6,7 @@
 - Authored DAX measures for key KPIs: Completion Rate, Knowledge Improvement, Average Satisfaction, Net Promoter Score (NPS), Automation Success %, and Data Quality Issues (30D).
 
 Developed multiple report pages:
-**Overview:** executive KPIs and enrollment trends
+**Overview:** executive KPIs and enrollment trends  
 **Engagement & Outcomes:** funnel and performance metrics  
 **Data Quality:** monitoring issues by type, system, severity  
 **Automation:** workflow success, duration, and processing metrics  
