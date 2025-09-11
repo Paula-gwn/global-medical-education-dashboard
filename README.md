@@ -1,4 +1,4 @@
-Global Medical Education Analytics Dashboard (Power BI)  
+📄Global Medical Education Analytics Dashboard (Power BI)  
 - Designed and implemented a Power BI dashboard to track medical education program performance, learner engagement, data quality, and automation workflows.
 - Collected and transformed 7 CSV data sources (Programs, Learners, Enrollments, Assessments, Surveys, Data Quality Issues, Automation Workflows) into a structured star schema model.
 - Built relationships between dimension and fact tables (Programs, Learners ↔ Enrollments ↔ Assessments/Surveys), applying Many-to-one cardinality and controlled filter directions for accurate reporting.
