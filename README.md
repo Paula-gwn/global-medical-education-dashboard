@@ -5,7 +5,7 @@
 - Created a Calendar table for time intelligence and implemented inactive relationships with USERELATIONSHIP for Data Quality and Automation trend analysis.
 - Authored DAX measures for key KPIs: Completion Rate, Knowledge Improvement, Average Satisfaction, Net Promoter Score (NPS), Automation Success %, and Data Quality Issues (30D).
 
-Developed multiple report pages:
+⚡Developed multiple report pages:  
 **Overview:** executive KPIs and enrollment trends  
 **Engagement & Outcomes:** funnel and performance metrics  
 **Data Quality:** monitoring issues by type, system, severity  
